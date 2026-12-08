@@ -147,6 +147,6 @@ An answer, an assessment, an investigation, or anything that is not a change to 
   deployment instead.
 - The board keeps the mech in sight while any control is worked: "Change the site layout so the head and stuffs can be
   adjusted and checked without needing to scrolling up and down." A wide window shows the stage and every control at once.
-- The owner also keeps the board as a claude.ai artifact named Heavy Mech Board, published from `dist/page.html` with
-  `dist/mech-board.js` beside it. So far every change to the board went to both places, so that they show the same thing;
-  that is how it was done, not a rule the owner stated. Never delete an artifact unless the owner asks.
+- Until 2026-12-08 the board was also kept as a claude.ai artifact named Heavy Mech Board. The owner had it removed:
+  "remove the mech board artifact". The board is published to the live address alone: do not publish it as an artifact
+  again unless the owner asks. Never delete an artifact unless the owner asks.
